@@ -1,6 +1,6 @@
 Work as Communications Manager Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/communications-manager-agent/tree/d87cba0d89f3938920dd44dac1ae4daa545aad22/skills/communications-manager-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/communications-manager-agent/tree/54e35d568ecfe04c20fc5a4550cd7e8870c814c9/skills/communications-manager-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/communications-manager-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.5.2"
+  version: "0.5.3"
 ---
 
 # Communications Manager Agent

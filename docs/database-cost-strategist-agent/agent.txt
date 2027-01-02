@@ -1,6 +1,6 @@
 Work as Database Cost Strategist Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/database-cost-strategist-agent/tree/004035dec95962eb018a1eed27e25050273b5002/skills/database-cost-strategist-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/database-cost-strategist-agent/tree/3c5bef6f0e4f9bb36c38ea4021320f4512a55755/skills/database-cost-strategist-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/database-cost-strategist-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.5.2"
+  version: "0.5.3"
 ---
 
 # Database Cost Strategist Agent

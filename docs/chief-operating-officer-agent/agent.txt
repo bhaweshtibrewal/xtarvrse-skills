@@ -1,6 +1,6 @@
 Work as Chief Operating Officer Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/chief-operating-officer-agent/tree/c23ed33b0a2529c7718c34b1111922849d4969db/skills/chief-operating-officer-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/chief-operating-officer-agent/tree/49ceb83d46a8aed9fa6d4869e2133d7b764e4e86/skills/chief-operating-officer-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/chief-operating-officer-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.6.2"
+  version: "0.6.3"
 ---
 
 # Chief Operating Officer Agent

@@ -1,6 +1,6 @@
 Work as Customer Support Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/customer-support-agent/tree/ac1cc4b348c85a233370cf4728dda603879816d0/skills/customer-support-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/customer-support-agent/tree/d1f65b0fc2e8ef091c2390544bdfdf708c74361d/skills/customer-support-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/customer-support-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.6.2"
+  version: "0.6.3"
 ---
 
 # Customer Support Agent

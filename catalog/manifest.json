@@ -490,14 +490,14 @@
     {
       "name": "attack-surface-auditor-agent",
       "repo": "bhaweshtibrewal/attack-surface-auditor-agent",
-      "version": "0.4.4",
-      "ref": "06a5aebf442b9beaa490f27ee041fb3fd8573c83",
+      "version": "0.4.5",
+      "ref": "589b713ac4f9315e9956a504d8994b049e44e6e5",
       "kind": "instructions",
-      "bundle_sha256": "c826e274e21976ed55cd77b75d156c12f89504ff48f605c103826a263c347252",
+      "bundle_sha256": "98097705e8d95621273804ff12d6b7fb43e02241ec316b842dd676b5603138c1",
       "files": [
         {
           "path": "skills/attack-surface-auditor-agent/SKILL.md",
-          "sha256": "dbd3e157a7b28cce37e2639ec29141d32a409625037d1e69492c45c8a9f3c8cb",
+          "sha256": "cb185300800262acbd186e215087de35e7d975015a88e7ca449d88f91ce208f6",
           "bytes": 13745
         },
         {
@@ -524,8 +524,8 @@
       "helpers": [
         {
           "path": "skills/attack-surface-auditor-agent/scripts/exposure_probe.py",
-          "sha256": "b76ff5a942f915d51cceed20c5a91f03dbd312843383e7d543e2260bf5248ffa",
-          "bytes": 17197,
+          "sha256": "42d1ce63b0744e34c620bb6c198aff8907f1321417b786141d490bc9f746a300",
+          "bytes": 18381,
           "kind": "script"
         }
       ]
@@ -632,14 +632,14 @@
     {
       "name": "backend-hardening-engineer-agent",
       "repo": "bhaweshtibrewal/backend-hardening-engineer-agent",
-      "version": "0.5.3",
-      "ref": "7af676e487453997893b08aefddf1a3a8d65afe4",
+      "version": "0.5.4",
+      "ref": "bac219d61759154ed42bbd84cf48d872c737ae91",
       "kind": "instructions",
-      "bundle_sha256": "358b470dd9c1b70aa183d6eb1dd6a28e61e2f713db5c6bfeeedae99163584cf6",
+      "bundle_sha256": "252b65a1c6cebeb5e011f8d2cff04dfe2dc69aff4a558929e71a81fc0efac864",
       "files": [
         {
           "path": "skills/backend-hardening-engineer-agent/SKILL.md",
-          "sha256": "e09271309d89b5388f337b08645307ac8cd85fba06d5dcb6cd6e0012d6e76369",
+          "sha256": "8906601e76ceceae629c17d478bf4b42e6ce865b37843884244cb5361cde00c7",
           "bytes": 9093
         },
         {
@@ -676,8 +676,8 @@
       "helpers": [
         {
           "path": "skills/backend-hardening-engineer-agent/scripts/checklist.py",
-          "sha256": "4c7f30810f4fe4321b7e5bbb401c409f937027f657ccbe5a8d39006c897c7fc6",
-          "bytes": 8859,
+          "sha256": "d5a514816204afbea709ddc71b7285bdbf802d345d243cf67cb8dd6ff614e117",
+          "bytes": 9012,
           "kind": "script"
         },
         {
@@ -688,8 +688,8 @@
         },
         {
           "path": "skills/backend-hardening-engineer-agent/scripts/prove.py",
-          "sha256": "936211d2eae64c001c19aab89be4d7780fc88acd5bbf512ded441be8b7639557",
-          "bytes": 17791,
+          "sha256": "d116437784f65e03ce3289b6f3f03b20ec52a41b276de36c09677cce8061f0ed",
+          "bytes": 19066,
           "kind": "script"
         }
       ]
@@ -773,14 +773,14 @@
     {
       "name": "brand-entity-specialist-agent",
       "repo": "bhaweshtibrewal/brand-entity-specialist-agent",
-      "version": "0.5.4",
-      "ref": "ca279ac3ebf610885af65596ef886497dd9e8add",
+      "version": "0.5.5",
+      "ref": "6a90aa4a7ef6873c014be76f9af622ce644fd9b0",
       "kind": "instructions",
-      "bundle_sha256": "a7b9b4b0a7554dc5b1053dbfeab82e7247f74bfa40016b0b8e59632de9a3884c",
+      "bundle_sha256": "2f15823c87fa406a2addd14951220dff4c017a4ee2fb275ac981628de058a4e6",
       "files": [
         {
           "path": "skills/brand-entity-specialist-agent/SKILL.md",
-          "sha256": "88de030106f7eee8acaaae478f7287e1006d8ff03fd1f0fc37eabc559df6f513",
+          "sha256": "1f6f2d0ca5344cd0332ca3c77c4198ad4584c3e5d7d2a68f8554df25f50235fc",
           "bytes": 11356
         },
         {
@@ -813,8 +813,8 @@
         },
         {
           "path": "skills/brand-entity-specialist-agent/scripts/entity_consistency.py",
-          "sha256": "0910cd4b1fe45afc992d5d078f23a263c5daf5e64d3d0c2e6e91a255424b62e1",
-          "bytes": 15028,
+          "sha256": "5ebee001c7f3fa2491712cbcb97c41374a09b13538cd76471e3c6df0cb52dea4",
+          "bytes": 16644,
           "kind": "script"
         }
       ]
@@ -822,14 +822,14 @@
     {
       "name": "brand-lead-agent",
       "repo": "bhaweshtibrewal/brand-lead-agent",
-      "version": "0.6.2",
-      "ref": "e334e6d05ed9eada272c3129fd593441f64c1d6d",
+      "version": "0.6.3",
+      "ref": "1ae627072367c41dd7e722e50cb6651b9016f42f",
       "kind": "instructions",
-      "bundle_sha256": "7d1c3d5997816375dd4e85d11e9f4279752efd04410ad4ea1306a69858c5f0e9",
+      "bundle_sha256": "08b1cb71d53bee00d7ed706caf535450286eab82dc7942cebe814ea27af7e146",
       "files": [
         {
           "path": "skills/brand-lead-agent/SKILL.md",
-          "sha256": "ac0f62097844a6e3fe0c3e4ac47823c79e0c3cdbc9785d9800b8a78ee93cee15",
+          "sha256": "7725db1c73f208833fd3f583d685d3849bd5df96a212db4b44c60317d7a29d30",
           "bytes": 8738
         },
         {
@@ -872,8 +872,8 @@
         },
         {
           "path": "skills/brand-lead-agent/scripts/contrast_check.py",
-          "sha256": "d4c181b1afeadc6c87693505e6ab56cd446be4279f7e632c139ce4e00d3f7731",
-          "bytes": 32444,
+          "sha256": "2a3d7b75ad293b968e057a8d1abbe5ef1493398b8d2e411b02dd38549b15eedf",
+          "bytes": 33612,
           "kind": "script"
         }
       ]
@@ -881,14 +881,14 @@
     {
       "name": "build-machine-steward-agent",
       "repo": "bhaweshtibrewal/build-machine-steward-agent",
-      "version": "0.6.3",
-      "ref": "28a2a87e2c20a49fba36029f65ca1d5d9003395b",
+      "version": "0.6.4",
+      "ref": "7c5470591445bc13c5666e5562352d7a011dec80",
       "kind": "instructions",
-      "bundle_sha256": "99271253afda633bb7235d5a9e710d860fbb2b8b37a00a7a71172368291b69f4",
+      "bundle_sha256": "354c4b61f06d859bb53f90f1d0fae9e906cdbcc236af1005bda7e145107013e7",
       "files": [
         {
           "path": "skills/build-machine-steward-agent/SKILL.md",
-          "sha256": "aa86efbffe2f8c1af8b920842b88ebcfb8f57c3f51953f91ae3bec07583ec784",
+          "sha256": "91c429057aa94db2e7c6407923b343d8520e1d9e57ad3da520cc6252e7e68313",
           "bytes": 9742
         },
         {
@@ -935,14 +935,14 @@
       "helpers": [
         {
           "path": "skills/build-machine-steward-agent/scripts/capacity.py",
-          "sha256": "7796e7518577d839a494e109a3c85d6d1fe6190f6eb6e53ac749d701901c52e4",
-          "bytes": 6698,
+          "sha256": "a9ba8530728b02b6844df7a53517a7c2aaa011bb12ae595bd7a1e6542870562a",
+          "bytes": 6958,
           "kind": "script"
         },
         {
           "path": "skills/build-machine-steward-agent/scripts/disk_map.py",
-          "sha256": "cbbc7f1281a59df1f4a60fe558071cfdfdb239f97a48d1eb9e454e932abb67fa",
-          "bytes": 20067,
+          "sha256": "cc4049b7b5a4ce45d56522c64ebf3a8e1b4435d13794f7ed561ca2b7ccc4ab42",
+          "bytes": 20778,
           "kind": "script"
         },
         {
@@ -953,8 +953,8 @@
         },
         {
           "path": "skills/build-machine-steward-agent/scripts/sweep.py",
-          "sha256": "49dc99c6b1ec4b5998757b3758f9dfd411458170efcafede81dfd28a5022a619",
-          "bytes": 25417,
+          "sha256": "a427c37a14fe63adf7130cf351af69ce1962c835621f7c11687eb87a41dc7486",
+          "bytes": 25853,
           "kind": "script"
         }
       ]
@@ -962,14 +962,14 @@
     {
       "name": "chief-financial-officer-agent",
       "repo": "bhaweshtibrewal/chief-financial-officer-agent",
-      "version": "0.5.2",
-      "ref": "b7f93bc2ac3a7e09f86e407b217e0e9649d470e2",
+      "version": "0.5.3",
+      "ref": "b5f3800504974b9fef0cc11bbc8aefdf0f9c2923",
       "kind": "instructions",
-      "bundle_sha256": "daccc95fdc1b45456c7d738b6f6af728b734a1a42ed49fb6d9aa6d62c0dfc6aa",
+      "bundle_sha256": "ce87ae58c0966a6cc8c164a100b22bce187ed0b8a7a381d7671fd9f18745041f",
       "files": [
         {
           "path": "skills/chief-financial-officer-agent/SKILL.md",
-          "sha256": "8107917b5fd5f174ffdf229cffbc473f5c10ce56211144601fca63734721eb41",
+          "sha256": "04f4378b45de0ac24064a78b60c5a2c7baa44fcadaedf8ee8eddbbd1bc3ef8c8",
           "bytes": 9171
         },
         {
@@ -1006,8 +1006,8 @@
       "helpers": [
         {
           "path": "skills/chief-financial-officer-agent/scripts/cash_out.py",
-          "sha256": "02d16be4992107ede86af661894c3fff7c0665624312eb2cb55f1356da704891",
-          "bytes": 14121,
+          "sha256": "ca64142e4de5882988bf52252bb364b05397a4b415e797792b3ad8f631593d4c",
+          "bytes": 15208,
           "kind": "script"
         }
       ]
@@ -1015,14 +1015,14 @@
     {
       "name": "chief-marketing-officer-agent",
       "repo": "bhaweshtibrewal/chief-marketing-officer-agent",
-      "version": "0.5.2",
-      "ref": "8c8c90176d9c7cf210be49441b9eafb95f294495",
+      "version": "0.5.3",
+      "ref": "3f8f805a32b9f4cd83d14301ab7c5c4b8663a089",
       "kind": "instructions",
-      "bundle_sha256": "32111a4e37c23f6fe91bdec5d4eb75bb241c93fc4df3a19a15d55081472cf584",
+      "bundle_sha256": "4d59087b50f1ae72f625edffbae491f346ab977ecd6a78f7126b96684155fa4a",
       "files": [
         {
           "path": "skills/chief-marketing-officer-agent/SKILL.md",
-          "sha256": "0ff6a178a6f4d450e72d087a95b57ac6e0e092d3ab68ef532c1529b98231230a",
+          "sha256": "6b4b619a6fc7b5ee80f0501865b2d688b138e07d0d7c97f4629704e7c2845ee8",
           "bytes": 8828
         },
         {
@@ -1054,8 +1054,8 @@
       "helpers": [
         {
           "path": "skills/chief-marketing-officer-agent/scripts/week_plan.py",
-          "sha256": "29ed20de19d117d3bab65601ad4c4a3f25d2939c149a89350f1f37973fea262d",
-          "bytes": 8410,
+          "sha256": "4f38f6b125a420ed2ee43a68ed6f1b7e1a632067950a5d779e51e2305219d9fd",
+          "bytes": 9330,
           "kind": "script"
         }
       ]
@@ -1136,14 +1136,14 @@
     {
       "name": "chief-operating-officer-agent",
       "repo": "bhaweshtibrewal/chief-operating-officer-agent",
-      "version": "0.6.2",
-      "ref": "c23ed33b0a2529c7718c34b1111922849d4969db",
+      "version": "0.6.3",
+      "ref": "49ceb83d46a8aed9fa6d4869e2133d7b764e4e86",
       "kind": "instructions",
-      "bundle_sha256": "6ded04d724aadd6acb88fe51bc78b8791175e159367b60c29d5abd3f1c1f1b05",
+      "bundle_sha256": "dd5bbc8eb2db114ced371832eb0a21b7df3f107528a5a9a180c6bf4dd9e44716",
       "files": [
         {
           "path": "skills/chief-operating-officer-agent/SKILL.md",
-          "sha256": "ced283449e7d63c3392410176d58aa9188f0824488220af17a5ba10173eae47c",
+          "sha256": "6c32e3f2eccf5123d9bc56160990598aedf0c84a0bc0727bd71496e6fb2325ad",
           "bytes": 10379
         },
         {
@@ -1195,14 +1195,14 @@
       "helpers": [
         {
           "path": "skills/chief-operating-officer-agent/scripts/find_promises.py",
-          "sha256": "7b04489fa2befb3abcbb68ae0c8b759c8ee4ffe709722029c844f95987239ac8",
-          "bytes": 15065,
+          "sha256": "8727ee73fbf04095d46dca67154d024cdd76caa712362b2c457d6934736e5920",
+          "bytes": 17856,
           "kind": "script"
         },
         {
           "path": "skills/chief-operating-officer-agent/scripts/slips.py",
-          "sha256": "4ba5e7971d36c2bdc1fa44a310972d3388035340f5ecbf28826a0fb79abd3f94",
-          "bytes": 10960,
+          "sha256": "35a7882aba6970b505038bce2bfe4fc9f2598da778be0fa4c89852973d48d882",
+          "bytes": 11124,
           "kind": "script"
         }
       ]
@@ -1210,14 +1210,14 @@
     {
       "name": "chief-product-officer-agent",
       "repo": "bhaweshtibrewal/chief-product-officer-agent",
-      "version": "0.6.4",
-      "ref": "cae369bf6a5636928d76b8d6c9b9fe667e848bd2",
+      "version": "0.6.5",
+      "ref": "b8eef8223d633097b8808c87a35fd8cde0d92209",
       "kind": "instructions",
-      "bundle_sha256": "67dad8b78f96391189fa3381fdfcbef887baf93233bd06742eb5e40a56c14a1f",
+      "bundle_sha256": "7fa48d69973df0666d278bc7454566539ce4267d445f0f1e07a69dc8b349d358",
       "files": [
         {
           "path": "skills/chief-product-officer-agent/SKILL.md",
-          "sha256": "88fd79744c542186cd3984fb57635a2e9ef68bb598d724643bebba299db6108e",
+          "sha256": "abb1f437c71f3807a99509ec5bc9f75b2f670022539b99206b4183601f92d40a",
           "bytes": 9135
         },
         {
@@ -1264,14 +1264,14 @@
       "helpers": [
         {
           "path": "skills/chief-product-officer-agent/scripts/demand.py",
-          "sha256": "468a9c70640f3e1ec3ae0480d4d2bc6681a8700d67862c9a298e2c783145d74a",
-          "bytes": 14318,
+          "sha256": "6f86eb16fbafeecaab3e035fc34b8011cd95bafeef5915f5cfc9347236061d6b",
+          "bytes": 15535,
           "kind": "script"
         },
         {
           "path": "skills/chief-product-officer-agent/scripts/next_build.py",
-          "sha256": "7189e9825b20e71aaa2837f924b179c5c818c8ee6c79c92beb7ad855e4d172b4",
-          "bytes": 8035,
+          "sha256": "0d29881b545c5e0e044d7c1a239dde9e76c091c1b7de5fbb785088b9fa3fae7d",
+          "bytes": 8052,
           "kind": "script"
         },
         {
@@ -1315,14 +1315,14 @@
     {
       "name": "chief-revenue-officer-agent",
       "repo": "bhaweshtibrewal/chief-revenue-officer-agent",
-      "version": "0.6.2",
-      "ref": "d91d929f9d2785d038c017070f6ed2cdf2f8a38d",
+      "version": "0.6.3",
+      "ref": "400d102346a1949a3a7dd4740d1d8e59ba14fb79",
       "kind": "instructions",
-      "bundle_sha256": "a23e05d09e8c2fd4a5e57b440ed94089b8170abafa0f7a3fcd97a837ebf5b550",
+      "bundle_sha256": "0f9315fa2cdf9961ef99a5e6dbc008426735cf616c355c16037e6a41c87bb806",
       "files": [
         {
           "path": "skills/chief-revenue-officer-agent/SKILL.md",
-          "sha256": "cd5105ff83706dc83702968eaa1bb67b702ddc74fb7f83587be5fb0f21b9aa9c",
+          "sha256": "b3659b5286d7588d9c4f7236a9fd5191ddf66768c1fbb1ac24e19de70e2f24b6",
           "bytes": 8996
         },
         {
@@ -1365,8 +1365,8 @@
         },
         {
           "path": "skills/chief-revenue-officer-agent/scripts/first_accounts.py",
-          "sha256": "43fb566d024f4a69c31bb15bd832752b65195b68e2eac4b73e7d4882350f6761",
-          "bytes": 11494,
+          "sha256": "8108af8418b89783891712f049449e76d21765824a8802c967969883e50e2eea",
+          "bytes": 11715,
           "kind": "script"
         }
       ]
@@ -1374,14 +1374,14 @@
     {
       "name": "chief-technology-officer-agent",
       "repo": "bhaweshtibrewal/chief-technology-officer-agent",
-      "version": "0.5.4",
-      "ref": "59df90c6ce82650655a1f85b9908416d445654b6",
+      "version": "0.5.5",
+      "ref": "99e8565284d28e3c924bd9e201d35190e15d5743",
       "kind": "instructions",
-      "bundle_sha256": "7c13fc6a54ac316b1e1ca33033fae8b8d700aa250b602fe8dec7d787cb245843",
+      "bundle_sha256": "1502c485610a21eb3188edc20f3cd15d933d0322a65d5574f36b1a0855cb0f63",
       "files": [
         {
           "path": "skills/chief-technology-officer-agent/SKILL.md",
-          "sha256": "2f53cf1b1e7c193409197631d0f75ace776ae9f3c230c07b54770ab7b40aacd1",
+          "sha256": "9924e3be9afc8b0f4fa41b0e6314a8629d3caf4c4049b16abfb1d959848924a7",
           "bytes": 8937
         },
         {
@@ -1425,8 +1425,8 @@
         },
         {
           "path": "skills/chief-technology-officer-agent/scripts/sample-app/env.example",
-          "sha256": "270ba16064f9787628a67f823394177624b150556ba1c64f37295785db36a27a",
-          "bytes": 45,
+          "sha256": "394dff48db3cddab79dc44244e2735fc0b4d53e1b5a5507a07cb7353935bb696",
+          "bytes": 30,
           "kind": "script"
         },
         {
@@ -1443,8 +1443,8 @@
         },
         {
           "path": "skills/chief-technology-officer-agent/scripts/truth_sweep.py",
-          "sha256": "76655cf7992b1e6c433b97ae9724046f62b45f78e419110193edef4b0ed4dcd2",
-          "bytes": 15551,
+          "sha256": "24a9798f37e0b24f9a9e61543f6a6de187820c1af309698abebf02cf83255b3d",
+          "bytes": 17474,
           "kind": "script"
         }
       ]
@@ -1452,14 +1452,14 @@
     {
       "name": "cloud-cost-controller-agent",
       "repo": "bhaweshtibrewal/cloud-cost-controller-agent",
-      "version": "0.5.3",
-      "ref": "abd390ccf076e46a6c636a437c11eea918564c59",
+      "version": "0.5.4",
+      "ref": "28f7294c5452e503ba3ff9c9f35736faa5b6bbf0",
       "kind": "instructions",
-      "bundle_sha256": "26f455551ca9b3bc95626e7c8a8918783f497868551581b319e8294fa44d3b93",
+      "bundle_sha256": "6e6e7a5408903bed7e84c934d00b19c72698b6c584380351720ef44907fc23d2",
       "files": [
         {
           "path": "skills/cloud-cost-controller-agent/SKILL.md",
-          "sha256": "6650d313990b42ef3ebf6787e19e6f17df8b3a033495e62a2ea095f228385b7f",
+          "sha256": "6da078e2c5a11694c55d842f35f497900d9d3b97eedf517299379bcca4403ea9",
           "bytes": 8745
         },
         {
@@ -1496,20 +1496,20 @@
       "helpers": [
         {
           "path": "skills/cloud-cost-controller-agent/scripts/first_wall.py",
-          "sha256": "f7834bf80c6b6adfd06030837feccdaae412acc033854026dd60b28ab93329b8",
-          "bytes": 10145,
+          "sha256": "7282bf10be86ea986eec8f2ceba4b6adf69763d43cf1d7cb0d1cec1b4b9734b9",
+          "bytes": 10751,
           "kind": "script"
         },
         {
           "path": "skills/cloud-cost-controller-agent/scripts/limits_guard.py",
-          "sha256": "e8b44aefd106a0f26673a49a05a91cf7b04df44fd390f118f6237bafcd1a1daf",
-          "bytes": 14564,
+          "sha256": "bb320c3fba29b8cc2a1aac6764664a8657842e5e6905239aa8e3880b225e374f",
+          "bytes": 14820,
           "kind": "script"
         },
         {
           "path": "skills/cloud-cost-controller-agent/scripts/meters.py",
-          "sha256": "fc021e7ec8e16b69cd8fe3e58544d70b1e84190d7eec73a6ef1a9d8da8b3f14b",
-          "bytes": 5628,
+          "sha256": "4ec576b00cefc62c09d82f21fc23beb70fc0e2761319a1ea9c56fc6156654ba7",
+          "bytes": 5716,
           "kind": "script"
         },
         {
@@ -1588,14 +1588,14 @@
     {
       "name": "communications-manager-agent",
       "repo": "bhaweshtibrewal/communications-manager-agent",
-      "version": "0.5.2",
-      "ref": "d87cba0d89f3938920dd44dac1ae4daa545aad22",
+      "version": "0.5.3",
+      "ref": "54e35d568ecfe04c20fc5a4550cd7e8870c814c9",
       "kind": "instructions",
-      "bundle_sha256": "6adf9ff70b266f815b1253c9378dd1c494d5f8d5d673d352b9d8faab65de94cd",
+      "bundle_sha256": "429764f07caa17679d03fc5427dece103bd0bd4b4af5b59b282331e5d17316b7",
       "files": [
         {
           "path": "skills/communications-manager-agent/SKILL.md",
-          "sha256": "e423ba65165a87ac994c71ecf274c2fc4ebb70726beb78db9eb50f53d32d39f4",
+          "sha256": "2f487127dab73a39c428c83c7c6991875b37f65204ea4b587db81956d88d72a9",
           "bytes": 7669
         },
         {
@@ -1632,8 +1632,8 @@
       "helpers": [
         {
           "path": "skills/communications-manager-agent/scripts/note_lint.py",
-          "sha256": "f41ed3bbef26ba71686b8f08371f123085eab1a5c4155bf4aeef09ebb1a78b06",
-          "bytes": 10899,
+          "sha256": "243d3c4e95b30cbc1c7efe8534dfe75f2546b321e11feb4f8cbd052c31760cfa",
+          "bytes": 11801,
           "kind": "script"
         }
       ]
@@ -1641,14 +1641,14 @@
     {
       "name": "community-manager-agent",
       "repo": "bhaweshtibrewal/community-manager-agent",
-      "version": "0.5.2",
-      "ref": "a47390cf840b110782c7e416ea4c5f5888b5be73",
+      "version": "0.5.3",
+      "ref": "01941add1768d6a2acc0d80c69710756293dcd73",
       "kind": "instructions",
-      "bundle_sha256": "89fcec6511b021e911fb952ac4e0ca6e84a48e7c9739b5014c8ce0e20c8a69a3",
+      "bundle_sha256": "ae722734427bd462abe86b929430e7b7b2342cb8d6ce78cba4ec28415cb6fbb9",
       "files": [
         {
           "path": "skills/community-manager-agent/SKILL.md",
-          "sha256": "6421f147c699607b63274ec48f490f4e56d37c7cb176485efb8bc988fbf681ff",
+          "sha256": "b34748787ac765c2232fb6c8e14e47639b5a371ad7b3facf494bbea2cf1f6d94",
           "bytes": 8067
         },
         {
@@ -1695,8 +1695,8 @@
       "helpers": [
         {
           "path": "skills/community-manager-agent/scripts/community_pulse.py",
-          "sha256": "9bd61b55f80d986a22fe83e4fa9a25785b306310a5d41d7b2699d4a8307bfe67",
-          "bytes": 7791,
+          "sha256": "fe96b0a5548d27c3312cf32b6d7cb3cc4d158ee7cc3102d2f23d0697c278be05",
+          "bytes": 8029,
           "kind": "script"
         }
       ]
@@ -1767,14 +1767,14 @@
     {
       "name": "content-consistency-manager-agent",
       "repo": "bhaweshtibrewal/content-consistency-manager-agent",
-      "version": "0.4.5",
-      "ref": "aaa8991d50ebdbf8596721ddf8ae16da7038f2aa",
+      "version": "0.4.6",
+      "ref": "3db0315e525839f32f0c8c23da8d154c5a08a09e",
       "kind": "instructions",
-      "bundle_sha256": "44e4b2aa83b2a657556664ed8dacf9e36d992646e6985f826b9808ead8f0fe49",
+      "bundle_sha256": "ccf5c21916f01e4d0d412913be1b1eb3f24b4342fa3ab315e638ec253b1aab41",
       "files": [
         {
           "path": "skills/content-consistency-manager-agent/SKILL.md",
-          "sha256": "f712b9ededafde5c4f16a933d11741560c32e4ec9ad5575a167a9e5f4a8fd06f",
+          "sha256": "ba856ce5e81dd2be949b0978e4d26ed417bfd73bb4841717f9a2f7e349a4cdb1",
           "bytes": 10699
         },
         {
@@ -1796,8 +1796,8 @@
       "helpers": [
         {
           "path": "skills/content-consistency-manager-agent/scripts/sweep.py",
-          "sha256": "00bc0126b817498c2339f2a3c4904d2a905deac51c653edb843df3e94aeb2e49",
-          "bytes": 16561,
+          "sha256": "06209e6f0513133a29c67ede46458bf6ae6a66fc0c9c3e2e1bb9957277ba2e95",
+          "bytes": 20106,
           "kind": "script"
         }
       ]
@@ -1864,14 +1864,14 @@
     {
       "name": "context-engineer-agent",
       "repo": "bhaweshtibrewal/context-engineer-agent",
-      "version": "0.5.4",
-      "ref": "26b6ae65da10007b502e327bce22d2f798bb433e",
+      "version": "0.5.5",
+      "ref": "130e440b625d1c120031e704f32a248177219476",
       "kind": "instructions",
-      "bundle_sha256": "6b5a85e643e36e3cbb41f62b1041e9cc8af2fe4b96079a3a60931dd235ee16d3",
+      "bundle_sha256": "87176bcb3a9545cc667672a1fd3151bb83cbe1cea56590c5fe71d500ebc1811a",
       "files": [
         {
           "path": "skills/context-engineer-agent/SKILL.md",
-          "sha256": "0ac17504ba7455fedc6500579fb1eea756b42743c945738b43e042d6f5ba62eb",
+          "sha256": "3c0378cc9c600bda7d775f0adcf5643dbca549c50b7a13ac2a9f1380f0549403",
           "bytes": 9003
         },
         {
@@ -1918,20 +1918,20 @@
       "helpers": [
         {
           "path": "skills/context-engineer-agent/scripts/coverage_check.py",
-          "sha256": "65569ff7ce46aaf00e3ccfd249eca7f5c6175332a8fd116372df479460f7b9d3",
-          "bytes": 4732,
+          "sha256": "ccc0cbd4232ed89549c7a47442ab6af5652dfe8906a01ccc445ab7903d8fca87",
+          "bytes": 5093,
           "kind": "script"
         },
         {
           "path": "skills/context-engineer-agent/scripts/cut_cards.py",
-          "sha256": "e8ebd7fe1cb7e4c34cdc94f08d007ff5c9542f9ba10301a363efa64afb9233d4",
-          "bytes": 7578,
+          "sha256": "86884b965f3777b80a62148a640615070bb3aa2b5391f2fa8f70bdd099369fd9",
+          "bytes": 7874,
           "kind": "script"
         },
         {
           "path": "skills/context-engineer-agent/scripts/start_context.py",
-          "sha256": "2debb2a5cae6ef6449851e3b46ce5c463aab2c45e4d5e62dbe0d21b6d3f34abc",
-          "bytes": 13762,
+          "sha256": "5914efdd00a28eecff88a069c643e4059357d42ba277e6b3e8eceefe5f561888",
+          "bytes": 14304,
           "kind": "script"
         }
       ]
@@ -1939,14 +1939,14 @@
     {
       "name": "context-librarian-agent",
       "repo": "bhaweshtibrewal/context-librarian-agent",
-      "version": "0.5.3",
-      "ref": "85808afaa5ef7891135b86af3813dbe079f3cea2",
+      "version": "0.5.4",
+      "ref": "c479836e8b4c15ee94242a492f65a1b325a3839c",
       "kind": "instructions",
-      "bundle_sha256": "0dbd8aaf4bfb6d0f0bba75ce1c726ef76f95c328d204e3e75d66cb8cbdf0a0b3",
+      "bundle_sha256": "fd7b3f856200519751a89002256a0c9a9edc7f9309d7a5e718a6862a6c893a7c",
       "files": [
         {
           "path": "skills/context-librarian-agent/SKILL.md",
-          "sha256": "6f6eea43ca68eb83178c1e66f6a0cc36bec869a41fb71151b10871b3675f14f0",
+          "sha256": "145f0781560ccc135f2b5a59d3e5537dc433ea2cb23f22aa7051ad274e3ae0ab",
           "bytes": 13215
         },
         {
@@ -1978,8 +1978,8 @@
       "helpers": [
         {
           "path": "skills/context-librarian-agent/scripts/lean_split.py",
-          "sha256": "3a31c51255bf9d6563a8f411ad7b12797df3b4308cd20addf1b54c14e6e760a5",
-          "bytes": 14483,
+          "sha256": "ecb4596663454235a71c8b7b8c338f35416ac650498d0cc78dc9d66a4ad03f7b",
+          "bytes": 15564,
           "kind": "script"
         }
       ]
@@ -2067,14 +2067,14 @@
     {
       "name": "copy-editor-agent",
       "repo": "bhaweshtibrewal/copy-editor-agent",
-      "version": "0.5.4",
-      "ref": "233837a093e2900aab8e96875d727dd0700ac214",
+      "version": "0.5.5",
+      "ref": "2df4f3c6f08b5f807a05b8cf66c4b4f40e788c87",
       "kind": "instructions",
-      "bundle_sha256": "19db4c4b756a60149338eebfe79df9afeb8ca0c304b76cc5050d473bfe261f22",
+      "bundle_sha256": "f855d98c19afaf38f456c40a4337b1ca1b70e95ee07ffc1f46b115c950f37c55",
       "files": [
         {
           "path": "skills/copy-editor-agent/SKILL.md",
-          "sha256": "a7eb3a2edab9a9ff657fff61509b154e216ca2ae4204da504784dc48a60994e4",
+          "sha256": "5b75418364ad32c6476840be8e448e753a44446ad188d78afb3ac099c3d21636",
           "bytes": 8837
         },
         {
@@ -2121,14 +2121,14 @@
       "helpers": [
         {
           "path": "skills/copy-editor-agent/scripts/slop_sweep.py",
-          "sha256": "d30259fc58ba2a7b8d20ec5e03a4b7f1e7302d6bc00a424f7a5e96e81461b2e2",
-          "bytes": 34057,
+          "sha256": "ae3a7b6260318f63dd198a86fc2a191710d9ded8eea534f6859a6272acf82efa",
+          "bytes": 35854,
           "kind": "script"
         },
         {
           "path": "skills/copy-editor-agent/scripts/voice_card.py",
-          "sha256": "a78a3e6de7342d2b7b324072d09cf8e7f895892437e4b2a8e60057d05dab1322",
-          "bytes": 12159,
+          "sha256": "4a7ab6edfeaf65c42a06fed67dd2f7440aa82856171fe95860dfac3e9aa77435",
+          "bytes": 12671,
           "kind": "script"
         }
       ]
@@ -2136,14 +2136,14 @@
     {
       "name": "core-product-manager-agent",
       "repo": "bhaweshtibrewal/core-product-manager-agent",
-      "version": "0.5.3",
-      "ref": "d879a745e39525f24144414a3091ea4e1b95d6a9",
+      "version": "0.5.4",
+      "ref": "021c06dbfa1a8f59e14859d166aeb5abd9e5c5c2",
       "kind": "instructions",
-      "bundle_sha256": "04c7537a6bce8d526ac809b31baed1f9e46ada6a0e4cacd353f340e39c8fb00c",
+      "bundle_sha256": "ecb35bfca3117e0236c1a81a160a649c28248d9d29d5b5af6cbbfbbea0ef5996",
       "files": [
         {
           "path": "skills/core-product-manager-agent/SKILL.md",
-          "sha256": "dd91137a7c48585d94300d467e2fae2e57ec3adfd0a396ccfaae3aa5c9c79e52",
+          "sha256": "5c82b772522dad2ae99a204daeed33b136c1bb67ae96e3986f283b319852a0ba",
           "bytes": 8426
         },
         {
@@ -2185,8 +2185,8 @@
       "helpers": [
         {
           "path": "skills/core-product-manager-agent/scripts/hard_rows.py",
-          "sha256": "e7867b462853589e3732ba5af0c71aea56491cd78512fa6d1a880c53a35eb97c",
-          "bytes": 10523,
+          "sha256": "e209a4b691fc53638ee3e4ccdd796001f9bf7aba63f7d9a11316831bb80a561b",
+          "bytes": 11320,
           "kind": "script"
         },
         {
@@ -2200,14 +2200,14 @@
     {
       "name": "customer-story-writer-agent",
       "repo": "bhaweshtibrewal/customer-story-writer-agent",
-      "version": "0.5.3",
-      "ref": "9ab75bda3ecca85245b52c8efe062b7341cbb863",
+      "version": "0.5.4",
+      "ref": "d0cb3d9820f8a5ea64bb1b18fb499dc4e1d79f9e",
       "kind": "instructions",
-      "bundle_sha256": "d78aca5ee5394b87a831b1a95dedbff106c633d75056ccca9941b6ab33fa09f1",
+      "bundle_sha256": "8e2ea257222e8e9ef13a2afb855ea84acb95e1a935c32f56b95616f11a909326",
       "files": [
         {
           "path": "skills/customer-story-writer-agent/SKILL.md",
-          "sha256": "0c16614436c20bf32c2df797e2c28c356419102aea86aa8f2f359e07a195019b",
+          "sha256": "4ad748bae56ab3097f30321bfa0e13f6745af14ff98c70900070e9d78a535029",
           "bytes": 8724
         },
         {
@@ -2239,8 +2239,8 @@
       "helpers": [
         {
           "path": "skills/customer-story-writer-agent/scripts/proof_sheet.py",
-          "sha256": "b243b32d2fda04c575f3b271fe7ec8500341e795d35cf899d35a1b2ec041884e",
-          "bytes": 9850,
+          "sha256": "cbe2a1c100387fbf2623df43e888d20eb7359d73fb20ab1ea85930201bf908b1",
+          "bytes": 10138,
           "kind": "script"
         },
         {
@@ -2251,8 +2251,8 @@
         },
         {
           "path": "skills/customer-story-writer-agent/scripts/story_check.py",
-          "sha256": "88a7dac1312d43c3649162594a7ff9c882d29eb02f9223ff73a1620cf39dbacc",
-          "bytes": 13588,
+          "sha256": "4a09653b6fd15f7603b8f98deb9ba73ec197b6b57a13e05c2d38d68cc6a61839",
+          "bytes": 15792,
           "kind": "script"
         }
       ]
@@ -2320,14 +2320,14 @@
     {
       "name": "customer-success-manager-agent",
       "repo": "bhaweshtibrewal/customer-success-manager-agent",
-      "version": "0.5.2",
-      "ref": "a8f782e8fb0ff83c9a899e0823a349e9c496b16f",
+      "version": "0.5.3",
+      "ref": "a424327e59eec28ea1ef6eb712f8f62f22d06e35",
       "kind": "instructions",
-      "bundle_sha256": "164d251ba51b2b65dbcb17ddd1b0f2d19ee54c7f00f94a7ebaa2c1c953755b1c",
+      "bundle_sha256": "1def903771222d3589c9fc0202aa8605f63c157dadf390f90e0e470f4f64c8b5",
       "files": [
         {
           "path": "skills/customer-success-manager-agent/SKILL.md",
-          "sha256": "f2f21e0e621b914c9c4b3c9de2f0b3b097efaf2e76f4b4978083dc3c11ef9440",
+          "sha256": "1617bb92ae80504b36d18057fe954a44a9f2aeb26e174f75e006f84973885abf",
           "bytes": 8814
         },
         {
@@ -2385,8 +2385,8 @@
         },
         {
           "path": "skills/customer-success-manager-agent/scripts/week.py",
-          "sha256": "d419d3cfb6803ddd7c1988ce870d6be7f623545ea5b4904ddb58e56183d33fd7",
-          "bytes": 9650,
+          "sha256": "d8e8149d00681872ea1453e9b318e10710062effc8ae1719f2294083a63de0b2",
+          "bytes": 9961,
           "kind": "script"
         }
       ]
@@ -2394,14 +2394,14 @@
     {
       "name": "customer-support-agent",
       "repo": "bhaweshtibrewal/customer-support-agent",
-      "version": "0.6.2",
-      "ref": "ac1cc4b348c85a233370cf4728dda603879816d0",
+      "version": "0.6.3",
+      "ref": "d1f65b0fc2e8ef091c2390544bdfdf708c74361d",
       "kind": "instructions",
-      "bundle_sha256": "97368efc3d7adba2112ca15662b67ff53af6c7f245e2ba59e74c9ff78deabe1f",
+      "bundle_sha256": "1a2e1da5804f51434d3fc98ff613e3afd66d6a7e5871ea9b86f940586e106f4b",
       "files": [
         {
           "path": "skills/customer-support-agent/SKILL.md",
-          "sha256": "e3d89c91709f4860b32cf2ed31249e7925261bdeff6523f774a9a3eff6f3997b",
+          "sha256": "2271b4a55adcaff1fc891625ec61b4ac295f7eb5c2909387d9e1a346de37c6d2",
           "bytes": 9828
         },
         {
@@ -2443,8 +2443,8 @@
       "helpers": [
         {
           "path": "skills/customer-support-agent/scripts/inbox_answers.py",
-          "sha256": "f3d6c6c2a45da614d8fd15c5cfa24bb5f00cb3d49306297d41286adff3881603",
-          "bytes": 24824,
+          "sha256": "27f1725093cb2852b439fb3e5871f32a5342584d6caca18ba417c18885a7d4a8",
+          "bytes": 26243,
           "kind": "script"
         }
       ]
@@ -2452,14 +2452,14 @@
     {
       "name": "data-analyst-agent",
       "repo": "bhaweshtibrewal/data-analyst-agent",
-      "version": "0.5.2",
-      "ref": "9db0b8ae0e093b1bbb38b9eeee3efa41393f68f0",
+      "version": "0.5.3",
+      "ref": "16fa0de408074eb5d485dfb5608001fc32b7a148",
       "kind": "instructions",
-      "bundle_sha256": "a613a9c3d9707cdee75c89b3bc75cfbf311a13b8c1234328c85418888e28f11a",
+      "bundle_sha256": "17871ee63b44a69216a98b10485e89a835733deecf429ea4938934c887906bfa",
       "files": [
         {
           "path": "skills/data-analyst-agent/SKILL.md",
-          "sha256": "b5c8afa71c35872b831e574fc2ba0632b984b1fa6817d3ab9e0cf3be78fbf9be",
+          "sha256": "066beed891e1008bb63baa2f12238a313a9acfbcefbcc74e2d7383bf9b8829ed",
           "bytes": 8619
         },
         {
@@ -2496,14 +2496,14 @@
       "helpers": [
         {
           "path": "skills/data-analyst-agent/scripts/sql_guard.py",
-          "sha256": "3b50ea9d4d8964bdc998c3b7a0b1f34bb17ae247c6faf1d559494849128f4774",
-          "bytes": 7099,
+          "sha256": "6d6c9a139a23681cd8b9290db6f4f9ea493ce8da8501181c67fb10a70ce38d9d",
+          "bytes": 7963,
           "kind": "script"
         },
         {
           "path": "skills/data-analyst-agent/scripts/why_it_moved.py",
-          "sha256": "6792bf9f76189f6f1ac104010d0750785395a984d928e138e452c354271f81ad",
-          "bytes": 15709,
+          "sha256": "4aafad0c3e6bd8ac0f9847fdde10b89e2b851123ccde75df7aacd31e6cecd60e",
+          "bytes": 16978,
           "kind": "script"
         }
       ]
@@ -2511,14 +2511,14 @@
     {
       "name": "database-cost-strategist-agent",
       "repo": "bhaweshtibrewal/database-cost-strategist-agent",
-      "version": "0.5.2",
-      "ref": "004035dec95962eb018a1eed27e25050273b5002",
+      "version": "0.5.3",
+      "ref": "3c5bef6f0e4f9bb36c38ea4021320f4512a55755",
       "kind": "instructions",
-      "bundle_sha256": "5a8e7a584bb06eb69256b3be6785b0ddb7e63329f8ba51df7c8e549ec439c804",
+      "bundle_sha256": "f04adcbcca6bacf182ed18883d44620ef792a4b27d4e3d932b46e0fabdb794e5",
       "files": [
         {
           "path": "skills/database-cost-strategist-agent/SKILL.md",
-          "sha256": "bf72644ad4fecb4c8f111c176c7d105deafb2a5cc480f12841e694f8a527d73f",
+          "sha256": "045325b9095e6e6acf064bca4596cce25417f0b850eb688081a685c0a2e96785",
           "bytes": 8348
         },
         {
@@ -2556,8 +2556,8 @@
         },
         {
           "path": "skills/database-cost-strategist-agent/scripts/db_headroom.py",
-          "sha256": "045fe8cef938beed8f917768b40c849d9404688746c476f2956de74c31a94975",
-          "bytes": 17631,
+          "sha256": "9449ec637d16f2aa6612b504922dc5b9ec0a65627dbc58da8b6e8a5d25ea4f13",
+          "bytes": 17785,
           "kind": "script"
         }
       ]
@@ -2565,14 +2565,14 @@
     {
       "name": "database-engineer-agent",
       "repo": "bhaweshtibrewal/database-engineer-agent",
-      "version": "0.4.4",
-      "ref": "0e40c1079395189a079992e3dcbbd51b3b14b7d4",
+      "version": "0.4.5",
+      "ref": "3a176c2e220ea8b99653b520341e16e323cfdbfb",
       "kind": "instructions",
-      "bundle_sha256": "a332ffd7218861af59e539ee16940332826bf1663954d9fba79d9a5dfd644d14",
+      "bundle_sha256": "4b0e98986d41b85d98d4954b7e939cf010e0f8bd7c45ecf5668741d8dec37ac4",
       "files": [
         {
           "path": "skills/database-engineer-agent/SKILL.md",
-          "sha256": "50013d278e682c1079330fe30c12aa74c9872531fdbec6d736f417426a97c0e9",
+          "sha256": "d0cc10aa81ed66a643a1d454e736d4e8d3d981de87a71aeec1deca191aa4209a",
           "bytes": 12742
         },
         {
@@ -2609,8 +2609,8 @@
       "helpers": [
         {
           "path": "skills/database-engineer-agent/scripts/prove.py",
-          "sha256": "6e6cb0d81e04d1adfbb02106fef093c11a70f6013491e30916260df425fe53af",
-          "bytes": 14570,
+          "sha256": "e0f238ca24550055f35971509027b40fa425d66235fe92101814f79c85989278",
+          "bytes": 15659,
           "kind": "script"
         },
         {
@@ -2624,14 +2624,14 @@
     {
       "name": "demand-generation-manager-agent",
       "repo": "bhaweshtibrewal/demand-generation-manager-agent",
-      "version": "0.5.4",
-      "ref": "9a9f8bfbdc54baf9c4f0dc615463d369b59349ce",
+      "version": "0.5.5",
+      "ref": "cfdc3d225e776c93706fdfd35621899f0e0838e8",
       "kind": "instructions",
-      "bundle_sha256": "4840613c3a7fa6a101f5a8e619065319f6bd44fedeb5283b2118831dc67483b2",
+      "bundle_sha256": "7710a7deb7c88e8ee940233dc114861e373786bc922365899d2f4a109d9f6968",
       "files": [
         {
           "path": "skills/demand-generation-manager-agent/SKILL.md",
-          "sha256": "e98e51920cd87c913e33d9a20f8bcae348291e792f5865238655e23defd43a2d",
+          "sha256": "6f055bf721b02b066bb4f37f0c530e5d1ea551aa666770c288fbc670c1020be9",
           "bytes": 8914
         },
         {
@@ -2678,8 +2678,8 @@
       "helpers": [
         {
           "path": "skills/demand-generation-manager-agent/scripts/programme.py",
-          "sha256": "3a8efdfad9f46d906f3784376e4a924018623c25fe34ef14716d2c4fd6c486b7",
-          "bytes": 28275,
+          "sha256": "bb3e534928c7c4f5cddce1ee64cc188f46452df02446154086703c2fa67f13cf",
+          "bytes": 30200,
           "kind": "script"
         },
         {
@@ -2690,8 +2690,8 @@
         },
         {
           "path": "skills/demand-generation-manager-agent/scripts/today.py",
-          "sha256": "aa1558543f43b6af772d1ac8ae786e16830fd8ac9a20474d5bf9bd5d4804a576",
-          "bytes": 24152,
+          "sha256": "7f11695adb34b6143014917a4eba0901f517b2e5be482f9b2bffb14427ef0f6e",
+          "bytes": 25836,
           "kind": "script"
         }
       ]
@@ -3067,14 +3067,14 @@
     {
       "name": "executive-assistant-agent",
       "repo": "bhaweshtibrewal/executive-assistant-agent",
-      "version": "0.5.3",
-      "ref": "b95815bad44cb991e124df5c2e672dd4ddf3597c",
+      "version": "0.5.4",
+      "ref": "7500352ab88d50b81306727c6f1b4d4efc2e7187",
       "kind": "instructions",
-      "bundle_sha256": "b09799447496163ed0154d4aaaf576f13d4155ede4f7ed6acdde035d804b8bfe",
+      "bundle_sha256": "bdcb7af9f3d36ad7b46e0d6e9f1ebb84da8f8e9cec7b8fecdbcf1f502e395850",
       "files": [
         {
           "path": "skills/executive-assistant-agent/SKILL.md",
-          "sha256": "72a2a08eae0f3653e6ac469e2df5864a18ed74a6d34e4020c4b948fbf9b26dfe",
+          "sha256": "341a54e48a043d24889fa88a91faa83478b6b042df61045dc9152eea456179e5",
           "bytes": 8006
         },
         {
@@ -3116,8 +3116,8 @@
       "helpers": [
         {
           "path": "skills/executive-assistant-agent/scripts/waiting.py",
-          "sha256": "31b8748570b74fbdf4e940348aa785aad00a121b0571bef40539aa0c22c785f9",
-          "bytes": 13658,
+          "sha256": "2d709ffee4325a86560af13dfcbe9d36c51996ac0ba2805ebbf14ac728eb2595",
+          "bytes": 14124,
           "kind": "script"
         }
       ]
@@ -3614,14 +3614,14 @@
     {
       "name": "head-of-content-agent",
       "repo": "bhaweshtibrewal/head-of-content-agent",
-      "version": "0.5.3",
-      "ref": "4b67e3fda10d7b803fa74772ec0baad048b66efb",
+      "version": "0.5.4",
+      "ref": "dd60fd0bad573ed64f8347ca6bdd5cedd62dafb5",
       "kind": "instructions",
-      "bundle_sha256": "56b2cf912cdb28973aa032e8ea3a293f1ba2f355aa5f1f88fdf53d00818a6b3c",
+      "bundle_sha256": "9f4a1990e31aa7da349672e1c17452514a623b0c6ed6d86b23f913035a25122b",
       "files": [
         {
           "path": "skills/head-of-content-agent/SKILL.md",
-          "sha256": "0b2015d0c0e139e5df8577c03728d5c7a1a911cbb23068c3f7321bcf3d4ca9d1",
+          "sha256": "183c0fca12cd315a926ac5ee0752b462ad1149f2b2faa570e101e54a4e3155c8",
           "bytes": 8838
         },
         {
@@ -3663,8 +3663,8 @@
       "helpers": [
         {
           "path": "skills/head-of-content-agent/scripts/content_audit.py",
-          "sha256": "81a64b9cdfa2cdbe5e04cb57447383411d14102ee51f598c873a09d37f961c6b",
-          "bytes": 13717,
+          "sha256": "1de4cf4ae8f747af6655a2323672e117fcad5fae493b27d4fb493f2ce2a36d9d",
+          "bytes": 17211,
           "kind": "script"
         }
       ]

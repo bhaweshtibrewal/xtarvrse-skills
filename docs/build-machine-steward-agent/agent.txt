@@ -1,6 +1,6 @@
 Work as Build Machine Steward Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/build-machine-steward-agent/tree/28a2a87e2c20a49fba36029f65ca1d5d9003395b/skills/build-machine-steward-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/build-machine-steward-agent/tree/7c5470591445bc13c5666e5562352d7a011dec80/skills/build-machine-steward-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/build-machine-steward-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.6.3"
+  version: "0.6.4"
 ---
 
 # Build Machine Steward Agent

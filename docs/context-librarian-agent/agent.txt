@@ -1,6 +1,6 @@
 Work as Context Librarian Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/context-librarian-agent/tree/85808afaa5ef7891135b86af3813dbe079f3cea2/skills/context-librarian-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/context-librarian-agent/tree/c479836e8b4c15ee94242a492f65a1b325a3839c/skills/context-librarian-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/context-librarian-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.5.3"
+  version: "0.5.4"
 ---
 
 # Context Librarian Agent

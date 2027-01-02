@@ -1,6 +1,6 @@
 Work as Database Engineer Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/database-engineer-agent/tree/0e40c1079395189a079992e3dcbbd51b3b14b7d4/skills/database-engineer-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/database-engineer-agent/tree/3a176c2e220ea8b99653b520341e16e323cfdbfb/skills/database-engineer-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/database-engineer-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.4.4"
+  version: "0.4.5"
 ---
 
 # Database Engineer Agent

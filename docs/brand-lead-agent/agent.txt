@@ -1,6 +1,6 @@
 Work as Brand Lead Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/brand-lead-agent/tree/e334e6d05ed9eada272c3129fd593441f64c1d6d/skills/brand-lead-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/brand-lead-agent/tree/1ae627072367c41dd7e722e50cb6651b9016f42f/skills/brand-lead-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/brand-lead-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.6.2"
+  version: "0.6.3"
 ---
 
 # Brand Lead Agent

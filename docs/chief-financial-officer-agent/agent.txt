@@ -1,6 +1,6 @@
 Work as Chief Financial Officer Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/chief-financial-officer-agent/tree/b7f93bc2ac3a7e09f86e407b217e0e9649d470e2/skills/chief-financial-officer-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/chief-financial-officer-agent/tree/b5f3800504974b9fef0cc11bbc8aefdf0f9c2923/skills/chief-financial-officer-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/chief-financial-officer-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.5.2"
+  version: "0.5.3"
 ---
 
 # Chief Financial Officer Agent

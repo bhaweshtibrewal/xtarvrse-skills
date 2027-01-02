@@ -1,6 +1,6 @@
 Work as Brand Entity Specialist Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/brand-entity-specialist-agent/tree/ca279ac3ebf610885af65596ef886497dd9e8add/skills/brand-entity-specialist-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/brand-entity-specialist-agent/tree/6a90aa4a7ef6873c014be76f9af622ce644fd9b0/skills/brand-entity-specialist-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/brand-entity-specialist-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.5.4"
+  version: "0.5.5"
 ---
 
 # Brand Entity Specialist Agent

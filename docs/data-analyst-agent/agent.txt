@@ -1,6 +1,6 @@
 Work as Data Analyst Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/data-analyst-agent/tree/9db0b8ae0e093b1bbb38b9eeee3efa41393f68f0/skills/data-analyst-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/data-analyst-agent/tree/16fa0de408074eb5d485dfb5608001fc32b7a148/skills/data-analyst-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/data-analyst-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.5.2"
+  version: "0.5.3"
 ---
 
 # Data Analyst Agent

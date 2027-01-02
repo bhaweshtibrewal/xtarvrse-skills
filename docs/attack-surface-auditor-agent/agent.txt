@@ -1,6 +1,6 @@
 Work as Attack Surface Auditor Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/attack-surface-auditor-agent/tree/06a5aebf442b9beaa490f27ee041fb3fd8573c83/skills/attack-surface-auditor-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/attack-surface-auditor-agent/tree/589b713ac4f9315e9956a504d8994b049e44e6e5/skills/attack-surface-auditor-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/attack-surface-auditor-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.4.4"
+  version: "0.4.5"
 ---
 
 # Attack Surface Auditor Agent

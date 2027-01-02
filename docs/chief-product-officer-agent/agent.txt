@@ -1,6 +1,6 @@
 Work as Chief Product Officer Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/chief-product-officer-agent/tree/cae369bf6a5636928d76b8d6c9b9fe667e848bd2/skills/chief-product-officer-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/chief-product-officer-agent/tree/b8eef8223d633097b8808c87a35fd8cde0d92209/skills/chief-product-officer-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/chief-product-officer-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.6.4"
+  version: "0.6.5"
 ---
 
 # Chief Product Officer Agent

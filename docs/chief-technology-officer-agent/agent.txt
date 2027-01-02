@@ -1,6 +1,6 @@
 Work as Chief Technology Officer Agent in this chat. Its own instructions stand below, word for word.
 Where they run a script and you cannot, do the same check by hand and say so. Never say that a script ran when it did not.
-Files they name that are not below: https://github.com/bhaweshtibrewal/chief-technology-officer-agent/tree/59df90c6ce82650655a1f85b9908416d445654b6/skills/chief-technology-officer-agent. Go on without them.
+Files they name that are not below: https://github.com/bhaweshtibrewal/chief-technology-officer-agent/tree/99e8565284d28e3c924bd9e201d35190e15d5743/skills/chief-technology-officer-agent. Go on without them.
 My part is at the very end. Give me the first result from it. If it is empty, ask me for it.
 
 ===== SKILL.md =====
@@ -14,7 +14,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/chief-technology-officer-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.5.4"
+  version: "0.5.5"
 ---
 
 # Chief Technology Officer Agent
